@@ -1,0 +1,153 @@
+
+*{ margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      text-decoration: none;
+      list-style: none;
+}
+.container{
+      /* max-width: 1200px; */
+      width: 95%;
+      margin: 0 auto;
+      padding: 0 20px;
+}
+body{
+    background-color: #000000;
+}
+.header{
+      background-color: #272C3D;
+      width: 100%;
+      padding: 30px;
+}
+.header__nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.inputcha {
+    width: 290px;
+    height: 40px;
+    border-radius: 10px;
+    background-color: #404864;
+}
+.header__right{
+    display: flex;
+    gap: 26px;
+    color: white;
+}
+
+.header__link {
+    color: white;
+    transition: 0.5s ease-in-out;
+}
+.header__link:hover{
+    color: #FF9C28;
+}
+.header__left{
+    display: flex;
+    gap: 45px;
+}
+.imput__ota{
+    background-color: #404864;
+}
+.input__img{
+    position: relative;
+    right: 30px;
+    top: 10px;
+}
+.header__item{
+    color: white;
+}
+
+.main__section {
+    display: flex;
+    justify-content: start;
+}
+.section__meny{
+    display: flex;
+    justify-content: space-between;
+}
+.section__img1{
+    position: relative;
+    top: 100px;
+}
+.section__h2{
+    text-align: center;
+    margin-top: 42px;
+    font-size: 32px;
+    margin-bottom: 10px;
+    color: white;
+}
+.section__text{
+    font-size: 18px;
+    color: white;
+    width: 430px;
+}
+.section__h{
+    color: white;
+    display: flex;
+    gap: 17px;
+    flex-direction: column;
+
+}
+.section1{
+    display: flex;
+    flex-direction: column;
+    gap: 17px;
+}
+
+.section_parent {
+    display: flex;
+    flex-direction: column;
+}
+.main__cards{
+    display: flex;
+    justify-content: center;
+    background-color: #1B1E27;
+    
+}
+.card__title{
+    color: #fff ;
+    font-weight: 400;
+    font-size: 24px;
+    font-family: Quantico;
+}
+.card{
+    display: flex;
+}
+.footer__meny{
+    display: flex;
+    justify-content: space-between;
+    color: white;
+    background-color: #272C3D;
+     padding-top: 21px;
+    padding-bottom: 21px;
+    padding-right: 50px;
+    
+
+}
+.footer__list{
+    display: flex;
+    gap: 26px;
+   
+}
+.footer__img{
+    padding: 0 40px;
+}
+.footer__link{
+    color: #fff;
+    transition: 0.5s ease-in-out;
+}
+.footer__link:hover{
+    color: #FF9C28;
+}
+select{
+    width: 165.49000549316406px;
+height: 30px;
+top: 20px;
+left: 1070.59px;
+background-color: #000000;
+color: #fff;
+border-radius:4px ;
+}
